@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn more about Paras's creative services.">
+  <meta name="theme-color" content="#080a09">
+  <title>Service Details — Paras</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="service-detail.css">
+  <script src="service-detail.js" defer></script>
+</head>
+<body class="service-page">
+  <header class="site-header">
+    <a class="brand" href="index.html#home" aria-label="Paras home">
+      <span class="brand-mark">P</span>
+      <span>Paras<span class="green">.</span></span>
+    </a>
+    <a class="service-header-link" href="index.html#services">All services <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main class="service-detail-main section-wrap">
+    <a class="service-back-link" href="index.html#services">← Back to services</a>
+
+    <article class="service-detail-card" id="service-content" hidden>
+      <p class="eyebrow">SERVICE DETAILS</p>
+      <span class="service-detail-icon" id="service-icon" aria-hidden="true"></span>
+      <h1 id="service-title"></h1>
+      <p class="service-detail-intro" id="service-description"></p>
+
+      <section class="service-includes">
+        <h2>What this service can include</h2>
+        <ul id="service-deliverables"></ul>
+      </section>
+
+      <a class="button button-green" href="index.html#contact">Let's discuss your project <span>↗</span></a>
+    </article>
+
+    <section class="service-not-found" id="service-error" hidden>
+      <p class="eyebrow">SERVICE NOT FOUND</p>
+      <h1>Let's find the right service.</h1>
+      <p>This service link may be incorrect. Return to the portfolio to explore all available services.</p>
+      <a class="button button-green" href="index.html#services">View all services <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer class="footer section-wrap">
+    <a class="brand" href="index.html#home">
+      <span class="brand-mark">P</span>
+      <span>Paras<span class="green">.</span></span>
+    </a>
+    <a class="service-footer-link" href="index.html#contact">Get in touch <span aria-hidden="true">↗</span></a>
+    <small>© <span id="year"></span> Paras. All rights reserved.</small>
+  </footer>
+</body>
+</html>
